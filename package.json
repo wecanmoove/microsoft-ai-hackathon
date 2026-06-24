@@ -1,0 +1,18 @@
+{
+  "name": "microsoft-ai-hackathon",
+  "version": "1.0.0",
+  "description": "Microsoft Developer AI Learning Hackathon - Copilot IA avec Azure",
+  "author": "Christophe Messana (wecanmoove)",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "@azure/cosmos": "^4.0.0",
+    "openai": "^4.24.0",
+    "dotenv": "^16.3.1"
+  }
+}
